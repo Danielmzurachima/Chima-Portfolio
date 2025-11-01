@@ -1,0 +1,29 @@
+.contact-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.contact-gif {
+  border-radius: 12px;
+  max-width: 100%;
+}
+
+.contact-card .btn {
+  transition: all 0.3s ease;
+}
+
+.contact-card .btn:hover {
+  background-color: #0bc63b;
+  color: #fff;
+}
+
+.social-links{
+    font-size: 1.5rem;
+    color: #000;
+    
+}

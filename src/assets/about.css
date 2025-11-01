@@ -1,0 +1,11 @@
+#about{
+     background-color: #0f141b;
+  color: #e9eef7;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 0;
+  position: relative;
+  overflow: hidden;
+}

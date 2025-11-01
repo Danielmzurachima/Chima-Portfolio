@@ -1,0 +1,235 @@
+/* Base dark theme */
+.hero-section {
+  background-color: #0f141b;
+  color: #e9eef7;
+  min-height: 100vh;
+  padding: 3rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Slim white line above title */
+.line {
+  width: 60px;
+  height: 4px;
+  background: #fff;
+  opacity: 0.6;
+  border-radius: 2px;
+  transform: translateX(0);
+  transition: transform 0.6s ease;
+}
+.line-animate {
+  transform: translateX(-10px);
+}
+
+/* Left content tweaks */
+.left {
+  padding-left: 2rem;
+}
+.title {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+.title span {
+  background: linear-gradient(90deg, #2A7B9B, #0BC63B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.lead {
+  color: #cbd5e1;
+  max-width: 560px;
+}
+
+/* Stats styling */
+.stats {
+  align-items: baseline;
+}
+.stat-item .stat-value {
+  color: #eaf2ff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.stat-item:hover .stat-value {
+  color: #0bc63b;
+  transform: scale(1.1);
+}
+.stat-item .stat-label {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  color: #cbd5e1;
+}
+
+/* Right profile image overlay */
+.profile-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.avatar-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: rgba(11, 198, 59, 0.15);
+  transform: translate(-50%, -50%);
+  filter: blur(50px);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Floating Particles */
+.particle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #0bc63b;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) translateX(0); opacity: 0.7; }
+  50% { transform: translateY(-8px) translateX(5px); opacity: 1; }
+  100% { transform: translateY(0) translateX(0); opacity: 0.7; }
+}
+
+/* Fade-in animation */
+.fade-in {
+  animation: fadeIn 0.9s ease forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+    flex-direction: column;
+  }
+  .left, .right {
+    width: 100%;
+  }
+  .avatar-bg {
+    display: none;
+  }
+}
+
+
+.btn-primary {
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 15px rgba(11, 198, 59, 0.8);
+  transform: translateY(-2px);
+}
+
+/* Shooting stars */
+.shooting-star {
+  position: absolute;
+  width: 2px;
+  height: 80px;
+  background: linear-gradient(45deg, #0BC63B, transparent);
+  top: -10%;
+  left: 0;
+  opacity: 0;
+  transform: rotate(45deg) translateX(0);
+  animation: shoot 2s linear infinite;
+}
+
+@keyframes shoot {
+  0% {
+    transform: translateX(0) translateY(0) rotate(45deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(300px) translateY(300px) rotate(45deg);
+    opacity: 0;
+  }
+}
+
+/* Multiple stars with different delays and speeds */
+.shooting-star:nth-child(1) {
+  top: 20%;
+  left: 10%;
+  animation-duration: 2s;
+  animation-delay: 0s;
+}
+.shooting-star:nth-child(2) {
+  top: 40%;
+  left: 30%;
+  animation-duration: 3s;
+  animation-delay: 1s;
+}
+.shooting-star:nth-child(3) {
+  top: 10%;
+  left: 70%;
+  animation-duration: 2.5s;
+  animation-delay: 0.5s;
+}
+.shooting-star:nth-child(4) {
+  top: 60%;
+  left: 50%;
+  animation-duration: 3.5s;
+  animation-delay: 2s;
+}
+.shooting-star:nth-child(5) {
+  top: 30%;
+  left: 80%;
+  animation-duration: 2.2s;
+  animation-delay: 1.5s;
+}
+
+
+/* Hero background container */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* Floating particles */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #0bc63b;
+  opacity: 0.6;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-10px) translateX(5px); }
+}
+
+/* Shooting stars */
+.shooting-star {
+  position: absolute;
+  width: 2px;
+  height: 80px;
+  background: linear-gradient(45deg, #0BC63B, transparent);
+  transform: rotate(45deg);
+  opacity: 0;
+  animation: shoot linear infinite;
+}
+
+@keyframes shoot {
+  0% { transform: translateX(0) translateY(0) rotate(45deg); opacity: 0; }
+  10% { opacity: 1; }
+  100% { transform: translateX(300px) translateY(300px) rotate(45deg); opacity: 0; }
+}
